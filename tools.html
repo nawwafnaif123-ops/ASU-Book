@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools & Activities - ASU Corner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg7">
+<div id="header"><h1 id="top"><img src="images/asu-logo.png" alt="ASU Corner Book Club logo" width="120" height="120"></h1></div>
+<nav><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="about.html">About Us</a> &nbsp;|&nbsp; <a href="resources.html">Resource Hub</a> &nbsp;|&nbsp; <a href="tools.html">Tools &amp; Activities</a> &nbsp;|&nbsp; <a href="stories.html">Success Stories</a> &nbsp;|&nbsp; <a href="services.html">Services &amp; Support</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a></nav>
+<h2>Tools &amp; Activities</h2>
+<p>Use the form to ask for a book. Use the tables and the planner to choose a category and plan your reading.</p>
+<p><a href="#guide">Category guide</a> | <a href="#request">Book request form</a> | <a href="#planner">Weekly reading planner</a> | <a href="#time">Reading time guide</a></p>
+<h3 id="guide">Which category fits you?</h3>
+<table border="1" style="width:100%">
+<tr><th>If you want</th><th>Choose</th></tr>
+<tr><td>A story to relax</td><td>Fiction</td></tr>
+<tr><td>To learn a skill</td><td>Programming or Self-help</td></tr>
+<tr><td>To learn about the past</td><td>History</td></tr>
+<tr><td>To understand science news</td><td>Science</td></tr>
+</table>
+<hr>
+<h3 id="request">Book request form</h3>
+<form action="" method="get">
+<fieldset>
+<legend>Your details</legend>
+Name: <input type="text" name="fullname" required><br><br>
+Email: <input type="email" name="email" required><br><br>
+Password for your account: <input type="password" name="psw"><br>
+</fieldset>
+<br>
+<fieldset>
+<legend>Your book</legend>
+Category: <input list="cats" name="category">
+<datalist id="cats">
+<option value="Fiction">
+<option value="History">
+<option value="Programming">
+<option value="Science">
+</datalist>
+<br><br>
+Level:
+<select name="level">
+<option value="easy">Easy</option>
+<option value="medium" selected>Medium</option>
+<option value="hard">Hard</option>
+</select>
+<br><br>
+Type:
+<input type="radio" name="type" value="paper" checked> Paper book
+<input type="radio" name="type" value="ebook"> E-book
+<br><br>
+Extras:
+<input type="checkbox" name="extras" value="wrap"> Gift wrap
+<input type="checkbox" name="extras" value="mark"> Bookmark
+<br><br>
+Copies: <input type="number" name="copies" min="1" max="10" value="1">
+Date needed: <input type="date" name="needed">
+<br><br>
+Notes:<br>
+<textarea name="notes" rows="4" cols="40">Write your notes here</textarea>
+</fieldset>
+<br>
+<input type="submit" value="Send request">
+<input type="reset">
+</form>
+<hr>
+<h3 id="planner">Weekly reading planner</h3>
+<p>Plan your reading for the week. Write the book name, the pages you plan to read, and tick the box when you finish.</p>
+<form action="" method="get">
+<table border="1" style="width:100%">
+<tr><th>Day</th><th>Book</th><th>Pages</th><th>Done</th></tr>
+<tr><td>Saturday</td><td><input type="text" name="book0"></td><td><input type="number" name="pages0" min="0" max="500"></td><td><input type="checkbox" name="done0" value="yes"></td></tr>
+<tr><td>Sunday</td><td><input type="text" name="book1"></td><td><input type="number" name="pages1" min="0" max="500"></td><td><input type="checkbox" name="done1" value="yes"></td></tr>
+<tr><td>Monday</td><td><input type="text" name="book2"></td><td><input type="number" name="pages2" min="0" max="500"></td><td><input type="checkbox" name="done2" value="yes"></td></tr>
+<tr><td>Tuesday</td><td><input type="text" name="book3"></td><td><input type="number" name="pages3" min="0" max="500"></td><td><input type="checkbox" name="done3" value="yes"></td></tr>
+<tr><td>Wednesday</td><td><input type="text" name="book4"></td><td><input type="number" name="pages4" min="0" max="500"></td><td><input type="checkbox" name="done4" value="yes"></td></tr>
+<tr><td>Thursday</td><td><input type="text" name="book5"></td><td><input type="number" name="pages5" min="0" max="500"></td><td><input type="checkbox" name="done5" value="yes"></td></tr>
+</table>
+<br>
+<input type="submit" value="Save plan">
+<input type="reset" value="Clear plan">
+</form>
+<p class="note">Tip: choose a small number of pages so you can finish every day.</p>
+<hr>
+<h3 id="time">Reading time guide</h3>
+<table border="1" style="width:100%">
+<caption>Pages per day and time needed for a 300-page book</caption>
+<tr><th>Pages per day</th><th>Days needed</th></tr>
+<tr><td>10</td><td>30</td></tr>
+<tr><td>20</td><td>15</td></tr>
+<tr><td>30</td><td>10</td></tr>
+</table>
+<hr>
+<div id="footer">
+<p>&copy; 2026 ASU Corner - Web-Based Programming 1301236 project</p>
+<p><a href="#top">Back to top</a></p>
+</div>
+</body>
+</html>

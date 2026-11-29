@@ -1,0 +1,34 @@
+/* ASU Corner - external style sheet */
+/* colors: dark navy #08162e, blue #1b3a6b, gold #e0c068, light text #dfe7f2, light blue #9cc3ee */
+* { font-family: Verdana, Arial, sans-serif; }
+body { background-color: #08162e; color: #dfe7f2; font-size: 100%; background-repeat: no-repeat; background-position: center; background-attachment: fixed; }
+.bg1 { background-image: url("images/bg1.jpg"); }
+.bg3 { background-image: url("images/bg3.jpg"); }
+.bg4 { background-image: url("images/bg4.jpg"); }
+.bg5 { background-image: url("images/bg5.jpg"); }
+.bg7 { background-image: url("images/bg7.jpg"); }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: #e0c068; }
+h4 { font-family: Georgia, "Times New Roman", serif; color: #9cc3ee; }
+p, li { text-align: justify; }
+#header { text-align: center; }
+nav { background-color: #1b3a6b; text-align: center; font-size: 105%; }
+nav a:link { color: white; text-decoration: none; font-weight: bold; }
+nav a:visited { color: white; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #e0c068; text-decoration: underline; }
+nav a:active { color: #9cc3ee; }
+a:link { color: #9cc3ee; }
+a:visited { color: #8aa9d6; }
+a:hover { color: #e0c068; text-decoration: none; }
+a:active { color: white; }
+.center { text-align: center; }
+.note { font-style: italic; color: #9fb0c8; font-size: 85%; }
+.quote { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 110%; color: white; text-indent: 20px; }
+.name { font-weight: bold; text-align: right; color: #9cc3ee; }
+th { background-color: #1b3a6b; color: #e0c068; }
+td { background-color: #0e2347; color: #dfe7f2; }
+legend { color: #e0c068; font-weight: bold; }
+details { background-color: #0e2347; }
+summary { color: #e0c068; font-weight: bold; }
+hr { color: #2f4f80; background-color: #2f4f80; }
+#footer { background-color: #0b1d3a; color: #dfe7f2; text-align: center; font-size: 80%; }
+#footer a:link, #footer a:visited { color: #9cc3ee; }
